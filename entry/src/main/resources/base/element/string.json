@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "MusicCat"
+    },
+    {
+      "name": "permission_read_media_reason",
+      "value": "musicat 需要访问存储中的音频文件以扫描和播放音乐"
+    }
+  ]
+}
